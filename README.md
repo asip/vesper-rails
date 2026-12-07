@@ -1,6 +1,6 @@
 # Vesper Rails
 
-Vesper Rails links Vesper and Ruby on Rails.
+Vesper Rails links Vesper and Ruby on Rails and helps you build a Rails backend that works with Vesper.
 
 ## Vesper
 
