@@ -38,11 +38,11 @@ Gem::Specification.new do |spec|
 
   # Uncomment to register a new dependency of your gem
   # spec.add_dependency "example-gem", "~> 1.0"
-  spec.add_runtime_dependency(%q<railties>, [">= 7.0"])
-  spec.add_runtime_dependency(%q<activemodel>, [">= 7.0"])
-  spec.add_dependency "alba", ">= 4.0.0"
-  spec.add_dependency "oj", ">= 3.17.7"
-  spec.add_dependency "typelizer", ">= 0.14.0"
+  spec.add_runtime_dependency("activemodel", [">= 7.0"])
+  spec.add_runtime_dependency("railties", [">= 7.0"])
+  spec.add_dependency "alba", ">= 4.0.3"
+  spec.add_dependency "oj", ">= 3.17.8"
+  spec.add_dependency "typelizer", ">= 0.15.0"
 
   # For more information and examples about making a new gem, check out our
   # guide at: https://guides.rubygems.org/make-your-own-gem/

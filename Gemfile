@@ -8,6 +8,6 @@ gemspec
 gem "irb"
 gem "rake", "~> 13.4.2"
 
-gem "rubocop", "~> 1.92.0"
+gem "rubocop", "~> 1.93.0"
 gem "rubocop-rails", "~> 2.38.0"
 gem "rubocop-rails-omakase", "~> 1.1.0"
