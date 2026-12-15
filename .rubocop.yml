@@ -1,8 +1,7 @@
-AllCops:
-  TargetRubyVersion: 3.2
+inherit_from: .rubocop_todo.yml
 
-Style/StringLiterals:
-  EnforcedStyle: double_quotes
+# Omakase Ruby styling for Rails
+inherit_gem:
+  rubocop-rails-omakase: rubocop.yml
 
-Style/StringLiteralsInInterpolation:
-  EnforcedStyle: double_quotes
+# Your own specialized rules go here

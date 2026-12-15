@@ -5,8 +5,8 @@ require_relative "lib/vesper/version"
 Gem::Specification.new do |spec|
   spec.name = "vesper-rails"
   spec.version = Vesper::VERSION
-  spec.authors = ["Yasumasa Ashida"]
-  spec.email = ["ys.ashida@gmail.com"]
+  spec.authors = [ "Yasumasa Ashida" ]
+  spec.email = [ "ys.ashida@gmail.com" ]
 
   spec.summary = "Vesper Rails"
   spec.homepage = "https://github.com/asip/vesper-rails"
@@ -34,12 +34,12 @@ Gem::Specification.new do |spec|
   end
   # spec.bindir = "exe"
   # spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
-  spec.require_paths = ["lib"]
+  spec.require_paths = [ "lib" ]
 
   # Uncomment to register a new dependency of your gem
   # spec.add_dependency "example-gem", "~> 1.0"
-  spec.add_runtime_dependency("activemodel", [">= 7.0"])
-  spec.add_runtime_dependency("railties", [">= 7.0"])
+  spec.add_runtime_dependency("activemodel", [ ">= 7.0" ])
+  spec.add_runtime_dependency("railties", [ ">= 7.0" ])
   spec.add_dependency "alba", ">= 4.0.3"
   spec.add_dependency "oj", ">= 3.17.8"
   spec.add_dependency "typelizer", ">= 0.15.0"
