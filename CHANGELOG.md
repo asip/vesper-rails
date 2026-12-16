@@ -1,3 +1,8 @@
+## [0.6.0] - 2026-12-16
+
+- Add initializers
+- Improve support for RFC 9457
+
 ## [0.5.0] - 2026-10-27
 
 - Add Vesper::Devise::JWT::FailureApp
