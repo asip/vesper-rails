@@ -5,6 +5,17 @@ module Vesper
     module JWT
       # Vesper::Devise::JWT::FailureApp module
       module FailureApp
+        def http_auth
+          self.status = 401
+          self.headers["WWW-Authenticate"] = %(Basic realm=#{Devise.http_authentication_realm.inspect}) if http_auth_header?
+          if request.content_type == "application/json" || request_format == :json
+            self.content_type = "application/problem+json"
+          else
+            self.content_type = request.format.to_s
+          end
+          self.response_body = http_auth_body
+        end
+
         protected
 
         def http_auth_body

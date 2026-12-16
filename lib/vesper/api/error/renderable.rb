@@ -86,6 +86,7 @@ module Vesper
 
           # puts error
 
+          response.content_type = "application/problem+json"
           render_resource Vesper::Resources::ErrorMapResource.new(Vesper::Models::ErrorMap.new(error)).serialize,
                           status:
         end
